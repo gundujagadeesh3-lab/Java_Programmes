@@ -1,1 +1,1 @@
-package Programs;
+package JavaPrograms;
