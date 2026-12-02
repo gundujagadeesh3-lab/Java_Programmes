@@ -1,21 +1,14 @@
-package Programs;
-
-import java.util.Scanner;
+package fundamentals;
 
 public class Product {
-   public static int productOfDigits(int n) {
-	   int prod = 1;
-	   while(n > 0) {
-		   int digit = n % 10;
-		   prod = prod * digit;
-		   n = n / 10;
-	   }
-	   return prod;
-   }
-   public static void main(String[] args) {
-	Scanner sc = new Scanner(System.in);
-	int n = sc.nextInt();
-	
-	System.out.println(productOfDigits(n));
-}
+	public static void main(String[] args) {
+	  int num = 99;
+	  int Product = 1;
+	    while(num>0) {
+	    int digit = num%10;
+	    Product *= digit;
+		num /= 10;
+ }
+    System.out.println(Product);
+ }
 }
